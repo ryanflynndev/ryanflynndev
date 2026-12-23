@@ -35,7 +35,7 @@ Hi there! I'm Ryan a passionate Full-Stack Engineer with a background in finance
 
 # Portfolio Site
 
-[Here you can find my personal portfolio site](https://ryanflynndev.github.io/portfolio-2022/)
+[Here you can find my personal portfolio site](https://www.ryanflynn.dev/)
 
 # Socials
 
